@@ -1,6 +1,7 @@
-Pony horse vet circa 2016 don't stick on public map unless friends are nowadays + active IG only but otherwise ➡️ [discord](https://discord.com/users/1282472494606844058) Hi LOL
+I've played with ponies since 2016 but I'm also just out of the loop with a lot of stuff here from not using social media sorry LOL
+<br>Otherwise ➡️ [discord](https://discord.com/users/1282472494606844058)
 
-If you know the crap I play as or if we share same jank on my page https://www.last.fm/user/BarrenFields say hi thanks and love people
+Don't stick on main map unless friends there but if you know the crap I play as or if we share same jank on my page https://www.last.fm/user/BarrenFields say hi thanks and love people
 
 [https://www.youtube.com/watch?v=eO1ACPV2SdM 
 ](https://www.youtube.com/watch?v=FOKGkxsr-3Y)
